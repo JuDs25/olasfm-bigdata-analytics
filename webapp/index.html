@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OLA SFM Analytics — Dashboard de Recompra & Retenção</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app" id="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="logo_olasfm.png" alt="OLA SFM" class="brand-image" />
+        <div class="brand-sub">Analytics</div>
+      </div>
+
+      <div class="nav-section">Geral</div>
+      <nav class="nav">
+        <a href="#" data-page="overview" class="active">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l9-9 9 9"/><path d="M5 10v10h14V10"/></svg>
+          Visão Geral
+        </a>
+      </nav>
+
+      <div class="nav-section">Análises</div>
+      <nav class="nav">
+        <a href="#" data-page="products">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7l-8-4-8 4 8 4 8-4z"/><path d="M4 12l8 4 8-4"/><path d="M4 17l8 4 8-4"/></svg>
+          Produtos
+        </a>
+        <a href="#" data-page="channels">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-9 8.5 8.5 8.5 0 0 1-7.6-4.7L3 21l1.7-1.4A8.38 8.38 0 0 1 12 3a8.5 8.5 0 0 1 9 8.5z"/></svg>
+          Canais
+        </a>
+        <a href="#" data-page="promotions">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.59 13.41 11 3H4v7l9.59 9.59a2 2 0 0 0 2.82 0l4.18-4.18a2 2 0 0 0 0-2.82z"/><path d="M7 7h.01"/></svg>
+          Promoções
+        </a>
+      </nav>
+
+      <div class="nav-section">Preditivo</div>
+      <nav class="nav">
+        <a href="#" data-page="campaigns">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+          Simulador de Campanhas
+        </a>
+      </nav>
+
+      <div class="sidebar-foot">
+        <strong>Última atualização</strong>
+        <span id="lastUpdated">--</span>
+        <div class="status"><span class="dot"></span> Dados atualizados</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div id="errorContainer"></div>
+      <div id="pageContainer"></div>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
