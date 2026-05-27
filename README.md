@@ -74,9 +74,9 @@ Coleta → Transformação → Data Warehouse → Camada Analytics → Modelagem
 
 ## Estrutura do Projeto
 
-* `/dashboard` → imagens e dashboards
-* `/data` → base anonimizada
-* `/python` → notebooks e modelos preditivos
+* `/dashboard` → imagens do dashboards
+* `/data` → base anonimizada em csv
+* `/python` → notebooks e modelos preditivos (a ser preenchido até o final do período mencionado abaixo)
 * `/webapp` → interface web
 * `/docs` → documentação do projeto
 
